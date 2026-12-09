@@ -1,0 +1,356 @@
+{
+  "when": "2026-12-07T12:01:03",
+  "passed": 58,
+  "failed": 0,
+  "exit_code": 0,
+  "tests": [
+    {
+      "test": "validation/test_classical.py::test_blank_sample_uniform_intensity",
+      "outcome": "passed",
+      "duration": 0.019,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_analytic_intensity_limit_smooth_absorber",
+      "outcome": "passed",
+      "duration": 0.014,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_energy_accounting_closes",
+      "outcome": "passed",
+      "duration": 0.014,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_poisson_mean_and_variance",
+      "outcome": "passed",
+      "duration": 0.011,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_detector_efficiency_scaling",
+      "outcome": "passed",
+      "duration": 0.018,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_ch1_estimator_unbiased",
+      "outcome": "passed",
+      "duration": 0.085,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_readout_only_for_cameras",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_ch2_no_fluctuation_control_has_zero_covariance",
+      "outcome": "passed",
+      "duration": 0.043,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_ch2_covariance_analytic_limit",
+      "outcome": "passed",
+      "duration": 0.168,
+      "message": ""
+    },
+    {
+      "test": "validation/test_classical.py::test_ch2_ratio_estimator_and_cauchy_schwarz",
+      "outcome": "passed",
+      "duration": 0.051,
+      "message": ""
+    },
+    {
+      "test": "validation/test_convergence.py::test_grid_refinement_within_2_percent[ch1_A]",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_convergence.py::test_grid_refinement_within_2_percent[ch3h_A]",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_convergence.py::test_grid_refinement_within_2_percent[ch3b_A]",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_convergence.py::test_grid_refinement_within_2_percent[dic_rms]",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_convergence.py::test_grid_refinement_within_2_percent[noon_rms]",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_dic_phase_difference_of_linear_ramp",
+      "outcome": "passed",
+      "duration": 0.036,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_dic_analytic_port_intensities",
+      "outcome": "passed",
+      "duration": 0.034,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_visibility_from_offset_scan",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_phase_ambiguity",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_ml_multi_offset_unbiased_classical_and_quantum",
+      "outcome": "passed",
+      "duration": 0.418,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_ml_variance_reaches_cramer_rao",
+      "outcome": "passed",
+      "duration": 0.15,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_dic_end_to_end_high_dose_recovers_truth",
+      "outcome": "passed",
+      "duration": 0.054,
+      "message": ""
+    },
+    {
+      "test": "validation/test_dic.py::test_quantum_outcomes_sum_to_one",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_asm_plane_wave_invariant",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_asm_energy_conservation_propagating",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_asm_forward_backward",
+      "outcome": "passed",
+      "duration": 0.003,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_asm_evanescent_decay",
+      "outcome": "passed",
+      "duration": 0.001,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_pupil_cutoff",
+      "outcome": "passed",
+      "duration": 0.001,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_pixel_integration_conserves_total",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_fourier_shift_integer_equals_roll",
+      "outcome": "passed",
+      "duration": 0.001,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_fourier_downsample_bandlimited_exact",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_phantom_ranges_and_conventions[absorption]",
+      "outcome": "passed",
+      "duration": 0.012,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_phantom_ranges_and_conventions[phase]",
+      "outcome": "passed",
+      "duration": 0.011,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_phantom_ranges_and_conventions[mixed]",
+      "outcome": "passed",
+      "duration": 0.011,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_phantom_zero_absorption_unit_transmittance",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_phantom_zero_phase_no_phase_contrast",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_optics.py::test_test_disk_separation",
+      "outcome": "passed",
+      "duration": 0.049,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_biphoton_normalisation",
+      "outcome": "passed",
+      "duration": 0.002,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_schmidt_weights_and_analytic_number",
+      "outcome": "passed",
+      "duration": 0.231,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_product_state_is_separable",
+      "outcome": "passed",
+      "duration": 0.005,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_epr_witness_detects_entanglement",
+      "outcome": "passed",
+      "duration": 0.024,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_qutip_entropy_matches_schmidt",
+      "outcome": "passed",
+      "duration": 0.536,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_reduced_state_matches_gsm_analytic",
+      "outcome": "passed",
+      "duration": 0.011,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_heralded_marginal_tilt_sum_vs_bruteforce",
+      "outcome": "passed",
+      "duration": 0.651,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_both_mode_semianalytic_vs_exact_4d",
+      "outcome": "passed",
+      "duration": 2.687,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_eta_squared_scaling_and_outcome_probabilities",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_eta_squared_scaling_monte_carlo",
+      "outcome": "passed",
+      "duration": 0.005,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_accidental_rate_time_tags",
+      "outcome": "passed",
+      "duration": 0.119,
+      "message": ""
+    },
+    {
+      "test": "validation/test_quantum.py::test_window_efficiency_limits",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_rmse_and_cnr_known_values",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_fisher_numeric_matches_analytic",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_fisher_loss_outcomes_carry_no_information",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_noon_heisenberg_scaling_ideal",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_bootstrap_ci_coverage",
+      "outcome": "passed",
+      "duration": 0.132,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_paired_ratio_detects_difference_and_null",
+      "outcome": "passed",
+      "duration": 0.19,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_holm_known_example",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_classification_rules",
+      "outcome": "passed",
+      "duration": 0.0,
+      "message": ""
+    },
+    {
+      "test": "validation/test_statistics.py::test_monte_carlo_convergence_rate",
+      "outcome": "passed",
+      "duration": 0.013,
+      "message": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EXP-20261207-113614-0fd5c3",
+  "name": "Core 180-condition sweep",
+  "kind": "sweep",
+  "created": "2026-12-07T11:36:14",
+  "environment": {
+    "code_version": "0.1.0",
+    "git": "6a8697d",
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+    "timestamp": "2026-12-07T11:36:14",
+    "qutip": "5.3.1"
+  },
+  "status": "completed",
+  "n_conditions": 180,
+  "validation": {
+    "passed": 58,
+    "failed": 0,
+    "when": "2026-12-07T11:36:09"
+  },
+  "finished": "2026-12-07T12:00:21"
+}

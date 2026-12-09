@@ -1,0 +1,43 @@
+{
+  "scene": "mixed",
+  "dose": 100000.0,
+  "acq_time_s": 10.0,
+  "n_mc": 100,
+  "seed": 12345,
+  "shear_um": 0.4,
+  "phase_offsets": [
+    0.0,
+    1.5707963267948966,
+    3.141592653589793,
+    4.71238898038469
+  ],
+  "corr_contrast": 1.0,
+  "corr_frames": 50,
+  "biphoton_sigma_um": 1.0,
+  "biphoton_pump_um": 30.0,
+  "qmc_mode": "heralded",
+  "max_pair_rate": 10000000.0,
+  "max_pixel_rate": 10000000.0,
+  "optics": {
+    "wavelength_um": 0.81,
+    "na": 0.4,
+    "fov_um": 51.2,
+    "grid_n": 256,
+    "det_bin": 4
+  },
+  "noise": {
+    "eta": 0.7,
+    "bg_ratio": 0.1,
+    "dark_rate": 0.0,
+    "readout_e": 0.0,
+    "detector": "spad",
+    "coinc_window_ns": 1.0,
+    "jitter_ns": 0.1,
+    "visibility_classical": 0.98,
+    "visibility_quantum": 0.9,
+    "phase_drift_rad": 0.0,
+    "enable_background": true,
+    "enable_dark": true,
+    "enable_readout": true
+  }
+}

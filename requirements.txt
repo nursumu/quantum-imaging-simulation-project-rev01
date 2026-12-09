@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+qutip>=5.0
+scikit-image>=0.22
+matplotlib>=3.8
+pandas>=2.1
+plotly>=5.20
+streamlit>=1.40
+pytest>=8.0
+tabulate>=0.9
+jupyter
